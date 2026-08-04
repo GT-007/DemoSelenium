@@ -2,31 +2,56 @@
 package testSuit;
 
 import org.testng.annotations.Test;
-
-import com.aventstack.extentreports.Status;
-
 import base.BaseClass;
 import pages.Home;
 import pages.LoginSignUp;
+import pages.MenuNavigator;
 import pages.Product;
+import utils.GenericFunctionLib;
 import utils.ReportLogger;
 
 
 public class TC04_SearchProducts extends BaseClass{
   @Test
-  public void SerachProducts() {
-	  System.out.println("TC04_SearchProducts : Start");
-	  LoginSignUp ObjLogin = new LoginSignUp(objDriver);
-	  ObjLogin.fun_login("gauravmanral0@gmail.com", "She@Steria987");
-	  Home objhome = new Home(objDriver);
-	  objhome.fun_LoggedInHomePgPresent();
-	  Product objproducts = new Product(objDriver);
-	  objproducts.SearchItems("premium polo");
-	  ReportLogger.fun_logInfoStepInReport(objDriver, objExtentIndividualTest, 1, "Registeration page displayed");	  
-	  ReportLogger.fun_logInfoStepInReport(objDriver, objExtentIndividualTest, 1, "Checking reporting");
-	  objproducts.verifyProductResult();
-	  System.out.println("TC04_SearchProducts : End"); 
-	  System.out.println("TC04_SearchProducts : End"); 
+  public void test() {
+	  
+	  boolean bol_status;
+	  String strTestStepDescription;
+	  LoginSignUp login = new LoginSignUp(objDriver);
+	  Home home = new Home(objDriver);
+	  MenuNavigator navigator = new MenuNavigator(objDriver);
+	  Product product = new Product(objDriver);
+	  
+	  GenericFunctionLib genericFun = new GenericFunctionLib(objDriver, objExtentIndividualTest);
+	  
+	  //************************************************************************************************8
+	  //Step : 1
+	  strTestStepDescription ="Login to Application and validate"; 
+	  ReportLogger.fun_logInfoStepInReport(objDriver, objExtentIndividualTest, 1, strTestStepDescription);
+	  
+	  login.fun_login(objProp.getProperty("strEmailId"), objProp.getProperty("strPassword"));
+	  bol_status = home.fun_LoggedInHomePgPresent();
+	  genericFun.fun_compareBolVariable(bol_status, true);
+	  
+	  //*************************************************************************************************
+	  //Step : 2
+	  strTestStepDescription ="Navigate to product page and validate"; 
+	  ReportLogger.fun_logInfoStepInReport(objDriver, objExtentIndividualTest, 2, strTestStepDescription);
+	  
+	  navigator.fun_navigator("PRODUCTS");
+	  bol_status = product.fun_productPgPresent();
+	  genericFun.fun_compareBolVariable(bol_status, true);
+	  
+	  //**************************************************************************************************
+	  //Step : 3
+	  strTestStepDescription ="Search Iteam and validate";
+	  ReportLogger.fun_logInfoStepInReport(objDriver, objExtentIndividualTest, 3, strTestStepDescription);
+	  
+	  product.SearchItems(MapTestData.get("Product"));
+	  bol_status= product.verifyProductResult();
+	  genericFun.fun_compareBolVariable(bol_status, true);
+	  
+	  //**************************************************************************************************
 	
   }
 }

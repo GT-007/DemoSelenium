@@ -7,8 +7,8 @@
         <methods>
           <include name="fun_tearDown"/>
           <include name="test"/>
-          <include name="fun_LauchBrowser"/>
           <include name="fun_testPreReq"/>
+          <include name="fun_LauchBrowser"/>
         </methods>
       </class> <!-- testSuit.TC01_RegisterNewUser -->
     </classes>

@@ -3,14 +3,14 @@
 <suite name="Failed suite [BatchExecution]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="UserFlowTests(failed)">
     <classes>
-      <class name="testSuit.TC02_UserLoginAndLogout">
+      <class name="testSuit.TC03_UserLoginWithWrongPassword">
         <methods>
           <include name="fun_tearDown"/>
           <include name="test"/>
-          <include name="fun_LauchBrowser"/>
           <include name="fun_testPreReq"/>
+          <include name="fun_LauchBrowser"/>
         </methods>
-      </class> <!-- testSuit.TC02_UserLoginAndLogout -->
+      </class> <!-- testSuit.TC03_UserLoginWithWrongPassword -->
     </classes>
   </test> <!-- UserFlowTests(failed) -->
 </suite> <!-- Failed suite [BatchExecution] -->

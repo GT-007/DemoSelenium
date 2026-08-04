@@ -1,13 +1,69 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-05-11T18:15:23 IST" name="BatchExecution" finished-at="2025-05-11T18:16:12 IST" duration-ms="48633">
+  <suite started-at="2026-08-03T18:49:42 IST" name="BatchExecution" finished-at="2026-08-03T18:51:08 IST" duration-ms="86044">
     <groups>
     </groups>
-    <test started-at="2025-05-11T18:15:23 IST" name="UserFlowTests" finished-at="2025-05-11T18:16:12 IST" duration-ms="48633">
+    <test started-at="2026-08-03T18:49:42 IST" name="UserFlowTests" finished-at="2026-08-03T18:51:08 IST" duration-ms="86044">
+      <class name="testSuit.TC04_SearchProducts">
+        <test-method is-config="true" signature="fun_LauchBrowser(java.lang.reflect.Method)[pri:0, instance:testSuit.TC04_SearchProducts@6aaceffd]" started-at="2026-08-03T18:50:51 IST" name="fun_LauchBrowser" finished-at="2026-08-03T18:50:54 IST" duration-ms="3433" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testSuit.TC04_SearchProducts.test()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fun_LauchBrowser -->
+        <test-method signature="test()[pri:0, instance:testSuit.TC04_SearchProducts@6aaceffd]" started-at="2026-08-03T18:50:54 IST" name="test" finished-at="2026-08-03T18:51:07 IST" duration-ms="12371" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test -->
+        <test-method is-config="true" signature="fun_tearDown(org.testng.ITestResult)[pri:0, instance:testSuit.TC04_SearchProducts@6aaceffd]" started-at="2026-08-03T18:51:07 IST" name="fun_tearDown" finished-at="2026-08-03T18:51:08 IST" duration-ms="943" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=test status=SUCCESS method=TC04_SearchProducts.test()[pri:0, instance:testSuit.TC04_SearchProducts@6aaceffd] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fun_tearDown -->
+      </class> <!-- testSuit.TC04_SearchProducts -->
+      <class name="testSuit.TC03_UserLoginWithWrongPassword">
+        <test-method is-config="true" signature="fun_LauchBrowser(java.lang.reflect.Method)[pri:0, instance:testSuit.TC03_UserLoginWithWrongPassword@e4487af]" started-at="2026-08-03T18:50:42 IST" name="fun_LauchBrowser" finished-at="2026-08-03T18:50:47 IST" duration-ms="5334" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void testSuit.TC03_UserLoginWithWrongPassword.test()]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fun_LauchBrowser -->
+        <test-method signature="test()[pri:0, instance:testSuit.TC03_UserLoginWithWrongPassword@e4487af]" started-at="2026-08-03T18:50:47 IST" name="test" finished-at="2026-08-03T18:50:50 IST" duration-ms="3055" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- test -->
+        <test-method is-config="true" signature="fun_tearDown(org.testng.ITestResult)[pri:0, instance:testSuit.TC03_UserLoginWithWrongPassword@e4487af]" started-at="2026-08-03T18:50:50 IST" name="fun_tearDown" finished-at="2026-08-03T18:50:51 IST" duration-ms="563" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=test status=SUCCESS method=TC03_UserLoginWithWrongPassword.test()[pri:0, instance:testSuit.TC03_UserLoginWithWrongPassword@e4487af] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fun_tearDown -->
+      </class> <!-- testSuit.TC03_UserLoginWithWrongPassword -->
       <class name="testSuit.TC02_UserLoginAndLogout">
-        <test-method is-config="true" signature="fun_LauchBrowser(java.lang.reflect.Method)[pri:0, instance:testSuit.TC02_UserLoginAndLogout@445b295b]" started-at="2025-05-11T18:15:59 IST" name="fun_LauchBrowser" finished-at="2025-05-11T18:16:04 IST" duration-ms="5195" status="PASS">
+        <test-method is-config="true" signature="fun_LauchBrowser(java.lang.reflect.Method)[pri:0, instance:testSuit.TC02_UserLoginAndLogout@687e99d8]" started-at="2026-08-03T18:50:28 IST" name="fun_LauchBrowser" finished-at="2026-08-03T18:50:32 IST" duration-ms="4463" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -18,15 +74,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- fun_LauchBrowser -->
-        <test-method signature="test()[pri:0, instance:testSuit.TC02_UserLoginAndLogout@445b295b]" started-at="2025-05-11T18:16:04 IST" name="test" finished-at="2025-05-11T18:16:10 IST" duration-ms="6477" status="PASS">
+        <test-method signature="test()[pri:0, instance:testSuit.TC02_UserLoginAndLogout@687e99d8]" started-at="2026-08-03T18:50:32 IST" name="test" finished-at="2026-08-03T18:50:41 IST" duration-ms="8741" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- test -->
-        <test-method is-config="true" signature="fun_tearDown(org.testng.ITestResult)[pri:0, instance:testSuit.TC02_UserLoginAndLogout@445b295b]" started-at="2025-05-11T18:16:10 IST" name="fun_tearDown" finished-at="2025-05-11T18:16:12 IST" duration-ms="1587" status="PASS">
+        <test-method is-config="true" signature="fun_tearDown(org.testng.ITestResult)[pri:0, instance:testSuit.TC02_UserLoginAndLogout@687e99d8]" started-at="2026-08-03T18:50:41 IST" name="fun_tearDown" finished-at="2026-08-03T18:50:42 IST" duration-ms="1075" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=test status=SUCCESS method=TC02_UserLoginAndLogout.test()[pri:0, instance:testSuit.TC02_UserLoginAndLogout@445b295b] output={null}]]]>
+                <![CDATA[[TestResult name=test status=SUCCESS method=TC02_UserLoginAndLogout.test()[pri:0, instance:testSuit.TC02_UserLoginAndLogout@687e99d8] output={null}]]]>
               </value>
             </param>
           </params>
@@ -35,11 +91,11 @@
         </test-method> <!-- fun_tearDown -->
       </class> <!-- testSuit.TC02_UserLoginAndLogout -->
       <class name="testSuit.TC01_RegisterNewUser">
-        <test-method is-config="true" signature="fun_testPreReq()[pri:0, instance:testSuit.TC01_RegisterNewUser@192c3f1e]" started-at="2025-05-11T18:15:23 IST" name="fun_testPreReq" finished-at="2025-05-11T18:15:23 IST" duration-ms="28" status="PASS">
+        <test-method is-config="true" signature="fun_testPreReq()[pri:0, instance:testSuit.TC01_RegisterNewUser@2e377400]" started-at="2026-08-03T18:49:42 IST" name="fun_testPreReq" finished-at="2026-08-03T18:49:42 IST" duration-ms="12" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- fun_testPreReq -->
-        <test-method is-config="true" signature="fun_LauchBrowser(java.lang.reflect.Method)[pri:0, instance:testSuit.TC01_RegisterNewUser@192c3f1e]" started-at="2025-05-11T18:15:23 IST" name="fun_LauchBrowser" finished-at="2025-05-11T18:15:30 IST" duration-ms="6681" status="PASS">
+        <test-method is-config="true" signature="fun_LauchBrowser(java.lang.reflect.Method)[pri:0, instance:testSuit.TC01_RegisterNewUser@2e377400]" started-at="2026-08-03T18:49:42 IST" name="fun_LauchBrowser" finished-at="2026-08-03T18:49:48 IST" duration-ms="6596" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -50,15 +106,15 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- fun_LauchBrowser -->
-        <test-method signature="test()[pri:0, instance:testSuit.TC01_RegisterNewUser@192c3f1e]" started-at="2025-05-11T18:15:30 IST" name="test" finished-at="2025-05-11T18:15:57 IST" duration-ms="26827" status="PASS">
+        <test-method signature="test()[pri:0, instance:testSuit.TC01_RegisterNewUser@2e377400]" started-at="2026-08-03T18:49:48 IST" name="test" finished-at="2026-08-03T18:50:26 IST" duration-ms="37528" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- test -->
-        <test-method is-config="true" signature="fun_tearDown(org.testng.ITestResult)[pri:0, instance:testSuit.TC01_RegisterNewUser@192c3f1e]" started-at="2025-05-11T18:15:57 IST" name="fun_tearDown" finished-at="2025-05-11T18:15:59 IST" duration-ms="1828" status="PASS">
+        <test-method is-config="true" signature="fun_tearDown(org.testng.ITestResult)[pri:0, instance:testSuit.TC01_RegisterNewUser@2e377400]" started-at="2026-08-03T18:50:26 IST" name="fun_tearDown" finished-at="2026-08-03T18:50:28 IST" duration-ms="1878" status="PASS">
           <params>
             <param index="0">
               <value>
-                <![CDATA[[TestResult name=test status=SUCCESS method=TC01_RegisterNewUser.test()[pri:0, instance:testSuit.TC01_RegisterNewUser@192c3f1e] output={null}]]]>
+                <![CDATA[[TestResult name=test status=SUCCESS method=TC01_RegisterNewUser.test()[pri:0, instance:testSuit.TC01_RegisterNewUser@2e377400] output={null}]]]>
               </value>
             </param>
           </params>

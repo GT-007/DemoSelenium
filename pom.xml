@@ -5,12 +5,13 @@
   <version>0.0.1-SNAPSHOT</version>
   
  	<dependencies>
-		 <!-- https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java -->
+		<!-- Source: https://mvnrepository.com/artifact/org.seleniumhq.selenium/selenium-java -->
 		<dependency>
 		    <groupId>org.seleniumhq.selenium</groupId>
 		    <artifactId>selenium-java</artifactId>
-		    <version>4.31.0</version>
-		</dependency> 
+		    <version>4.45.0</version>
+		    <scope>compile</scope>
+		</dependency>
 	
 		<!-- https://mvnrepository.com/artifact/org.testng/testng -->
 		<dependency>

@@ -16,7 +16,8 @@ public class GenericFunctionLib{
 			ReportLogger.fun_logStatusStepInReport(driver, test, Status.PASS,"Validated");
 		}
 		else
-		{
+		{	
+			
 			ReportLogger.fun_logStatusStepInReport(driver, test, Status.FAIL, "Not validated");
 		}
 	}
